@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.codex.villagerbalance.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["LootableContainerMixin", "LootTableMixin", "VillagerMixin", "WanderingTraderMixin", "WorldMixin"],
+  "injectors": {"defaultRequire": 1}
+}

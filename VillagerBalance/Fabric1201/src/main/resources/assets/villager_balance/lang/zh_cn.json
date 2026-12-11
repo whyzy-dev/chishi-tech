@@ -1,0 +1,8 @@
+{
+  "message.villager_balance.grant": "已发放 %s 颗绿宝石。放下背包里的木桶即可取用。",
+  "message.villager_balance.expired": "绿宝石活动结束。绿宝石及其矿石、方块和配方已开始清理。村民改收钻石，原绿宝石报酬改发绿色染料。",
+  "commands.villager_balance.time.pending": "倒计时尚未开始。首位玩家进入存档后默认倒计时 %s 游戏刻。",
+  "commands.villager_balance.time.remaining": "距离清理绿宝石和切换交易还有 %s 游戏刻。",
+  "commands.villager_balance.time.updated": "倒计时已更新为 %s 游戏刻。",
+  "commands.villager_balance.time.expired": "绿宝石活动已经结束。"
+}

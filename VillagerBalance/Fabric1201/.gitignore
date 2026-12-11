@@ -1,0 +1,14 @@
+.gradle/
+.gradle-temp/
+.gradle-user-home/
+build/
+run/
+run-gametest/
+*.log
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+.env
+.env.*
+local.properties
+.idea/
+.vscode/

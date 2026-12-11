@@ -1,0 +1,8 @@
+{
+  "message.villager_balance.grant": "You received %s emeralds. Place the barrels from your inventory to retrieve them.",
+  "message.villager_balance.expired": "The emerald event has ended. Emeralds, ores, blocks, and their recipes are being removed. Villagers now charge diamonds and pay out green dye in place of emeralds.",
+  "commands.villager_balance.time.pending": "The countdown has not started. The default is %s ticks after the first player joins.",
+  "commands.villager_balance.time.remaining": "%s ticks remain until the emerald purge and trade changes.",
+  "commands.villager_balance.time.updated": "Countdown set to %s ticks.",
+  "commands.villager_balance.time.expired": "The emerald event has already ended."
+}

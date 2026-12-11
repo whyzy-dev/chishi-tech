@@ -2,11 +2,11 @@
 
 ## 源码内容
 
-仓库：[YzhwY/MyCompanion-unofficial](https://github.com/YzhwY/MyCompanion-unofficial)，默认分支 main。
+模组源码位于[赤石科技](https://github.com/whyzy-dev/chishi-tech)仓库的 `MyCompanion/`，默认分支为 `main`。[原独立仓库](https://github.com/whyzy-dev/MyCompanion-unofficial)
 
-仓库根目录就是 MyCompanion，包含两个独立平台工程、共同封面、脚本、技术文档和许可证。不要上传整个公用开发工作区。仓库不使用 GitHub Actions，构建与发布检查在本地完成。
+`MyCompanion/` 包含两个独立平台工程、共同封面、脚本、技术文档和许可证。构建与发布检查在本地完成。
 
-导出经过筛选的源码压缩包：
+在 `MyCompanion/` 下运行以下命令导出源码压缩包。
 
 ```sh
 python scripts/export-source.py
@@ -23,17 +23,15 @@ python scripts/export-source.py
 
 ## 更新源码
 
-在仓库克隆中修改后，先按 BUILDING.md 构建和检查，再查看 git diff 和待提交文件。首次从源码包建立本地仓库时可使用：
+克隆赤石科技仓库后，在 `MyCompanion/` 内修改源码并按 [BUILDING.md](BUILDING.md) 构建检查。回到仓库根目录后查看差异并提交该目录。
 
 ```sh
-git init -b main
-git add .
-git commit -m "Prepare 1.0.0 Release source"
-git remote add origin https://github.com/YzhwY/MyCompanion-unofficial.git
-git push -u origin main
+git diff -- MyCompanion
+git add -- MyCompanion
+git diff --cached -- MyCompanion
 ```
 
-已有远程提交时应先克隆或同步仓库，不能用新的独立提交覆盖现有历史。不要强制推送。上传源码不自动代表发布安装包、建立版本标签或发布 Release。
+提交并推送前先同步远程分支。安装包、版本标签与 GitHub Release 可在需要发布新版本时单独处理。
 
 ## 本地验证
 

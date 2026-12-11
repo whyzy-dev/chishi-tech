@@ -1,6 +1,6 @@
 # MyCompanion 仓库开发约定
 
-- 本仓库只包含“我的伙伴非官方移植版”，同时维护 Fabric1201 和 NeoForge263。先读 docs/BUILDING.md 与 docs/MAINTENANCE.md。
+- 本目录是“我的伙伴非官方移植版”的独立工程目录，同时维护 Fabric1201 和 NeoForge263。先读 docs/BUILDING.md 与 docs/MAINTENANCE.md。
 - 两版功能、设置及 mod_version 默认同步；Minecraft、Loader、Java 与 API 版本独立，不得混用。
 - 使用各平台 scripts/gradle.ps1 或 scripts/build-all.ps1。位于原公用工作区时复用公用工具；独立克隆时使用本仓库 Wrapper 与已安装的 JDK。不得写死作者电脑路径、自动下载本机 JDK 或修改全局 Java/Gradle 设置。
 - 修改后构建并检查真实退出码。GameTest 显式开启；测试后 clean build，正式包不能含测试类或测试场地。不自动接受 EULA。

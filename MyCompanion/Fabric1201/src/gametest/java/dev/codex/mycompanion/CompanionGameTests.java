@@ -101,7 +101,7 @@ public final class CompanionGameTests implements net.fabricmc.fabric.api.gametes
         }
         player.refreshPositionAndAngles(Vec3d.ofBottomCenter(origin).x, origin.getY(), Vec3d.ofBottomCenter(origin).z, 0, 0);
         player.setPitch(75);
-        
+
         var fox = (CompanionFoxEntity) spawn(helper, player, origin);
         fox.refreshPositionAndAngles(origin.getX() + 4.5, origin.getY(), origin.getZ() + 0.5, 0, 0);
         state.toggle(player.getUuid(), 1);

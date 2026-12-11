@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "villager_balance",
+  "version": "${version}",
+  "name": "村民平衡性修复 2.0",
+  "description": "一天的绿宝石活动，随后切换为钻石购入和绿色染料结算。",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.codex.villagerbalance.ModMain"
+    ],
+    "client": ["dev.codex.villagerbalance.BalanceClient"]
+  },
+  "mixins": [
+    "villager_balance.mixins.json",
+    {"config": "villager_balance.client.mixins.json", "environment": "client"}
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
