@@ -60,6 +60,6 @@ python .\scripts\verify-releases.py
 
 普通 build 不自动执行 GameTest。测试后须 clean build，避免测试入口进入发布包。安装包与源码包位于每个工程 build/libs，源码包不能安装。检查脚本输出 build/release-manifest.json，可用 --edition 单独验证某一版。
 
-本仓库不使用 GitHub Actions。通过上述命令在本地构建和检查；正式安装包与源码 JAR 均包含根目录的 MIT LICENSE，两版元数据声明同步为 MIT。
+本仓库不使用 GitHub Actions。通过上述命令在本地构建和检查。自 1.0.1 起，正式安装包与源码 JAR 均包含本模组的 WTFPL v2 许可证，两版元数据声明为 `WTFPL`。NeoForge 的两个 JAR 也附带模板许可证。
 
 构建、引擎测试和客户端人工验收是不同层级。不要自动接受 Minecraft EULA。

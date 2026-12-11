@@ -45,11 +45,9 @@
 
 ## 许可证
 
-本项目原创代码采用 [MIT License](./LICENSE) 发布。
+从 1.0.1 起，本项目原创代码采用 [WTFPL v2](./LICENSE) 发布。1.0.0 发布时使用 MIT 许可证。
 
-允许在遵守许可证条件的前提下使用、修改及再分发项目代码。
-
-本项目使用 Minecraft 游戏原有的狐狸模型与纹理。Minecraft 相关素材、名称及商标仍归其各自权利人所有，不包含在本项目的 MIT 授权范围内。
+本项目使用 Minecraft 游戏原有的狐狸模型与纹理。Minecraft 相关素材、名称及商标仍归其各自权利人所有。NeoForge 模板沿用其[原许可证](NeoForge263/TEMPLATE_LICENSE.txt)。
 
 ## 声明
 

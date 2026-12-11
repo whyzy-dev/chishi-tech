@@ -48,8 +48,9 @@ dependencies {
 
 processResources {
     inputs.property 'version', project.version
+    inputs.property 'mod_license', project.mod_license
     inputs.property 'enableGameTests', enableGameTests
-    filesMatching('fabric.mod.json') { expand version: project.version }
+    filesMatching('fabric.mod.json') { expand version: project.version, mod_license: project.mod_license }
     doLast {
         if (enableGameTests) {
             def metadata = file("${destinationDir}/fabric.mod.json")

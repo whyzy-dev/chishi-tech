@@ -17,7 +17,7 @@ python scripts/export-source.py
 ## 维护约定
 
 - README 正文由作者维护，保留已填写内容；未填写的子目录 README 继续保留大纲。
-- 原创代码使用根目录的 MIT LICENSE；两版元数据、安装包和源码 JAR 中的 LICENSE 保持一致。
+- 自 1.0.1 起，原创代码使用本模组的 WTFPL v2 许可证。两版元数据、安装包和源码 JAR 中的 LICENSE 保持一致。
 - NeoForge 官方模板许可保留在 NeoForge263/TEMPLATE_LICENSE.txt；该许可说明的是模板部分。
 - Minecraft 游戏素材等第三方内容的范围以 README 说明为准。封面继续使用 branding 中用户提供的原图，不重绘或替换。
 

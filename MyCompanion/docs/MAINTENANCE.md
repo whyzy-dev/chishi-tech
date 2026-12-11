@@ -1,6 +1,6 @@
 # 双版本维护
 
-当前正式版本为 1.0.0 Release。构建环境见 [BUILDING.md](BUILDING.md)。
+当前源码版本为 1.0.1。构建环境见 [BUILDING.md](BUILDING.md)。
 
 ## 结构
 
@@ -42,6 +42,6 @@ Goal 优先级：游泳 0、脚下 1、机关 2、跟随 3、环顾 4。跟随�
 
 封面只能使用用户指定的图片，原图及 SHA-256 在 branding 中。Fabric icon、NeoForge iconFile/bannerFile 和 JAR Manifest 均由发布检查验证。不要擅自生成替代图。
 
-发布顺序：修改两版与版本配置 → 相关测试 → clean build → 发布包检查 → 更新 CHANGELOG 和验证记录 → 由作者决定并上传 Release。README 主体由作者编写，保留已填写内容。原创代码采用 MIT，根目录 LICENSE、两版元数据和包内许可证须一致；保留第三方许可。不添加 GitHub Actions。
+修改两版和版本配置后运行相关测试，再执行 clean build 和发布包检查。更新 CHANGELOG 和验证记录，由作者决定是否上传 Release。README 主体由作者维护。自 1.0.1 起，原创代码采用 WTFPL v2，本模组 LICENSE、两版元数据和包内许可证须一致。保留第三方许可。不添加 GitHub Actions。
 
 至少验证：生成和唯一性、跟随和召回、跨维度、多人归属、设置持久化、面板权限、脚下行为、实际压力板/绊线输出、免伤与旧伙伴清理。未实测内容必须明确标记，不能用构建或单一平台结果替代其他验收。

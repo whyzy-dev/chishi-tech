@@ -4,6 +4,7 @@
   "version": "${version}",
   "name": "村民平衡性修复 2.0",
   "description": "一天的绿宝石活动，随后切换为钻石购入和绿色染料结算。",
+  "license": "WTFPL",
   "environment": "*",
   "entrypoints": {
     "main": [

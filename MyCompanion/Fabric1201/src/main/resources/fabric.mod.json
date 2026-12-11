@@ -20,5 +20,5 @@
     "fabric-api": "*"
   },
   "icon": "assets/my_companion/icon.png",
-  "license": "MIT"
+  "license": "${mod_license}"
 }

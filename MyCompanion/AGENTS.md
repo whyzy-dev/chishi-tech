@@ -7,6 +7,6 @@
 - 保留 mod ID my_companion、实体 ID 与旧存档兼容。客户端代码按平台侧别隔离。
 - 封面使用 branding/resources/assets/my_companion/icon.png 中用户提供的原图。未经要求不重绘、替换或修改图片；发布校验比较原图 SHA-256。
 - README 正文由作者编写。保留作者已填写内容，不得恢复为大纲或擅自改写；未填写的子目录 README 继续保留待填提示。技术说明写入 docs。
-- 原创代码采用根目录 LICENSE 的 MIT 许可证；两版元数据和发布包同步。保留第三方许可；封面继续使用用户提供的原图。不添加 GitHub Actions。
+- 自 1.0.1 起，原创代码采用本目录 LICENSE 的 WTFPL v2；两版元数据和发布包同步。保留第三方许可；封面继续使用用户提供的原图。不添加 GitHub Actions。
 - build、缓存、run、日志、存档、凭据和发布 JAR 不提交；Gradle Wrapper JAR 与测试场地 NBT 属于可提交的构建输入。
 - 源码上传包由 scripts/export-source.py 生成，不能直接压缩整个工作目录。不得擅自推送 GitHub 或发布 Release。

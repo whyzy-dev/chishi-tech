@@ -25,7 +25,7 @@ def properties(path):
 def verify(edition=None):
     releases = []
     license_text = (ROOT / "LICENSE").read_text(encoding="utf-8").replace("\r\n", "\n")
-    assert license_text.startswith("MIT License\n"), "Expected MIT license"
+    assert "Version 2, December 2004" in license_text, "Expected WTFPL v2"
     icon = ICON_MASTER.read_bytes()
     assert icon[:8] == b"\x89PNG\r\n\x1a\n", "Icon must be a PNG"
     width, height = struct.unpack(">II", icon[16:24])
@@ -39,12 +39,18 @@ def verify(edition=None):
         project = ROOT / folder
         props = properties(project / "gradle.properties")
         version = props["mod_version"]
+        assert props["mod_license"] == "WTFPL", "Expected WTFPL SPDX identifier"
         versions.add(version)
         stem = f"[{NAME}]my-companion-unofficial-{version}-{loader}{props['minecraft_version']}"
         jar = project / "build/libs" / (stem + ".jar")
         sources = jar.with_name(stem + "-sources.jar")
         if not sources.is_file():
             raise ValueError(f"Missing sources: {sources}")
+        if loader == "NeoForge":
+            template_license = (project / "TEMPLATE_LICENSE.txt").read_bytes()
+            for path in (jar, sources):
+                with zipfile.ZipFile(path) as archive:
+                    assert archive.read("TEMPLATE_LICENSE.txt") == template_license
         with zipfile.ZipFile(jar) as archive:
             entries = archive.namelist()
             assert archive.read("LICENSE").decode("utf-8").replace("\r\n", "\n") == license_text
@@ -73,14 +79,14 @@ def verify(edition=None):
                 assert metadata["id"] == "my_companion" and metadata["version"] == version
                 assert metadata["name"] == NAME and metadata["depends"]["minecraft"] == props["minecraft_version"]
                 assert metadata["icon"] == ICON_PATH
-                assert metadata["license"] == "MIT"
+                assert metadata["license"] == props["mod_license"]
                 assert "fabric-gametest" not in metadata["entrypoints"], "Test entrypoint leaked into metadata"
                 for entrypoints in metadata["entrypoints"].values():
                     for entrypoint in entrypoints:
                         assert entrypoint.replace(".", "/") + ".class" in entries
             else:
                 metadata = tomllib.loads(archive.read("META-INF/neoforge.mods.toml").decode("utf-8"))
-                assert metadata["license"] == "MIT"
+                assert metadata["license"] == props["mod_license"]
                 mod = metadata["mods"][0]
                 assert mod["modId"] == "my_companion" and mod["version"] == version and mod["displayName"] == NAME
                 assert mod["iconFile"] == ICON_PATH and mod["bannerFile"] == ICON_PATH and mod["iconBlur"] is False
